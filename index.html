@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Yo Seeds | Haute Botany</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --moss: #1B2B21;
+      --gold: #C4A484;
+      --cream: #F9F6F2;
+      --charcoal: #121212;
+      --clay: #D97757;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--cream);
+      color: var(--moss);
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      letter-spacing: -0.01em;
+    }
+    .font-serif { font-family: 'Fraunces', serif; }
+    
+    .app-container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .scroll-area {
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 120px;
+      scrollbar-width: none;
+    }
+    .scroll-area::-webkit-scrollbar { display: none; }
+
+    .premium-card {
+      background: white;
+      border: 1px solid rgba(27, 43, 33, 0.05);
+      border-radius: 2px; /* Brutalist luxury often uses sharp or very subtle corners */
+      transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    
+    .glass-nav {
+      background: rgba(249, 246, 242, 0.8);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(27, 43, 33, 0.05);
+    }
+
+    @keyframes subtle-reveal {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-app {
+      animation: subtle-reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+
+    .text-balance { text-wrap: balance; }
+
+    /* Custom button styles */
+    .btn-moss {
+      background: var(--moss);
+      color: white;
+      transition: all 0.3s ease;
+    }
+    .btn-moss:hover {
+      background: #2a4033;
+      transform: translateY(-1px);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
